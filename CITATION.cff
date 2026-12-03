@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the forthcoming paper listed in CITATION.bib; its arXiv identifier will be added when available."
+type: dataset
+title: "Patchwork Propagation heavy-hex Floquet Ising benchmark data"
+authors:
+  - family-names: "Rudolph"
+    given-names: "Manuel S."
+    affiliation: "EPFL"
+  - name: "Patchwork Propagation team, EPFL"
+version: "2026-12-03"
+date-released: "2026-12-03"

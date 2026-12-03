@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-03",
+  "hardware": {
+    "model": "MacBook Pro (MacBookPro18,3)",
+    "chip": "Apple M1 Pro",
+    "cores": "8 cores: 6 performance, 2 efficiency",
+    "memory": "16 GB",
+    "threads": 4,
+    "julia": "1.11.2"
+  },
+  "measurement": "end-to-end elapsed time and maximum resident set size from /usr/bin/time -l; propagation time from the script",
+  "runs": [
+    {
+      "circuit": "floquet_mixed_field_ising_mag_51qx16c",
+      "wall_seconds_end_to_end": 42.54,
+      "wall_seconds_propagation": 37.01,
+      "peak_rss_GB": 1.146,
+      "stored_moments": 100666144,
+      "M_final": 0.3977577,
+      "max_abs_diff_from_archived_l4": 4.999999997368221e-08
+    },
+    {
+      "circuit": "floquet_mixed_field_ising_mag_51qx30c",
+      "wall_seconds_end_to_end": 74.02,
+      "wall_seconds_propagation": 68.68,
+      "peak_rss_GB": 1.161,
+      "stored_moments": 100666144,
+      "M_final": 0.3762371,
+      "max_abs_diff_from_archived_l4": 6.899999999143702e-08
+    },
+    {
+      "circuit": "floquet_mixed_field_ising_mag_74qx27c",
+      "wall_seconds_end_to_end": 105.86,
+      "wall_seconds_propagation": 100.9,
+      "peak_rss_GB": 1.601,
+      "stored_moments": 150999424,
+      "M_final": 0.3793113,
+      "max_abs_diff_from_archived_l4": 9.300000003431563e-08
+    }
+  ],
+  "runs_l5": [
+    {
+      "circuit": "floquet_mixed_field_ising_mag_51qx16c",
+      "wall_seconds_end_to_end": 43.31,
+      "wall_seconds_propagation": 37.81,
+      "peak_rss_GB": 1.178,
+      "stored_moments": 100701568,
+      "M_final": 0.3967103,
+      "max_abs_diff_from_archived_l5": 8.300000003957919e-08
+    },
+    {
+      "circuit": "floquet_mixed_field_ising_mag_51qx30c",
+      "wall_seconds_end_to_end": 73.73,
+      "wall_seconds_propagation": 68.54,
+      "peak_rss_GB": 1.219,
+      "stored_moments": 100701568,
+      "M_final": 0.3759072,
+      "max_abs_diff_from_archived_l5": 8.400000001129726e-08
+    },
+    {
+      "circuit": "floquet_mixed_field_ising_mag_74qx27c",
+      "wall_seconds_end_to_end": 106.56,
+      "wall_seconds_propagation": 101.28,
+      "peak_rss_GB": 1.377,
+      "stored_moments": 151056448,
+      "M_final": 0.3781276,
+      "max_abs_diff_from_archived_l5": 1.1999999999234845e-07
+    }
+  ]
+}

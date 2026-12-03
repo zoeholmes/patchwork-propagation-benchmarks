@@ -1,0 +1,32 @@
+[
+  {
+    "file": "data/source/lattice51.tsv",
+    "archive_member": "figures/data/fig1/lattice51.tsv",
+    "sha256": "2a9c578cf891ccc939b00d586edab4dbacb89b2321fea1d5fce3062f80c4b022"
+  },
+  {
+    "file": "data/source/lattice74.tsv",
+    "archive_member": "figures/data/patch28ladders/lattice74.tsv",
+    "sha256": "e3cbf7eae579fcd285053da4c356a010acab0ea4434e43ce94fcdc3269cf1e1f"
+  },
+  {
+    "file": "data/source/patch28.tsv",
+    "archive_member": "figures/data/patch28ladders/patch28.tsv",
+    "sha256": "3b8de568663d67c85a588b89c21d39c5762fb0fff1a8c777efd4b23518bbba72"
+  },
+  {
+    "file": "data/source/patch28_rmse.tsv",
+    "archive_member": "figures/data/patch28ladders/patch28_rmse.tsv",
+    "sha256": "acd6e0125a69a3028da2fb08d3b6e994be4b47a84707f3b144d5dd01a309ac7b"
+  },
+  {
+    "file": "data/source/patch28_depth.tsv",
+    "archive_member": "figures/data/patch28depth/patch28_depth.tsv",
+    "sha256": "de5b4ece176fbeca505bd0ec51155ee908bb5eb93ccdb4142d97dd7459d1808d"
+  },
+  {
+    "file": "data/source/patch28_depth_cost.tsv",
+    "archive_member": "figures/data/patch28depth/patch28_depth_cost.tsv",
+    "sha256": "e036512326ee6eaa15fa06c32aa39969483c9b08e68148e3f903e398894087a4"
+  }
+]

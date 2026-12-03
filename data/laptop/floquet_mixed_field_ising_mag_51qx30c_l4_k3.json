@@ -1,0 +1,4 @@
+{"instance": "floquet_mixed_field_ising_mag_51qx30c", "nqubits": 51, "cycles": 30, "l": 4, "k": 3, "loops": true, "nloops": 6,
+"stored_moments": 100666144, "wall_seconds_propagation": 68.68, "peak_rss_GB": 1.161,
+"threads": 4, "julia": "1.11.2", "cpu": "Apple M1 Pro", "ncpu": 6,
+"M_final": 0.37623712}

@@ -1,11 +1,25 @@
 cff-version: 1.2.0
-message: "Please cite the forthcoming paper listed in CITATION.bib; its arXiv identifier will be added when available."
+message: "Please cite the paper listed in CITATION.bib (arXiv:2612.06180)."
 type: dataset
 title: "Patchwork Propagation heavy-hex Floquet Ising benchmark data"
 authors:
   - family-names: "Rudolph"
     given-names: "Manuel S."
+    alias: "MSRudolph"
     affiliation: "EPFL"
   - name: "Patchwork Propagation team, EPFL"
-version: "2026-12-03"
-date-released: "2026-12-03"
+version: "2026-12-10"
+date-released: "2026-12-10"
+references:
+  - type: article
+    title: "Exploiting system geometry and spatial Markovianity to simulate quantum circuits"
+    authors:
+      - family-names: "Rudolph"
+        given-names: "Manuel S."
+      - family-names: "Holmes"
+        given-names: "Zoë"
+    year: 2026
+    url: "https://arxiv.org/abs/2612.06180"
+    identifiers:
+      - type: other
+        value: "arXiv:2612.06180"

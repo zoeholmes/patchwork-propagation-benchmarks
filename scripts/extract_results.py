@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recreate the submitted values (laptop, ell = 4) and the comparison with the archived Jed sweep."""
+"""Recreate the submitted values (laptop, ell = 4) and the comparison with the cluster sweep."""
 import csv, json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
@@ -12,7 +12,7 @@ for qubits, cycle in [(51, 16), (51, 30), (74, 27)]:
     with (ROOT / f"data/laptop/{ident}_l4_k3.tsv").open(newline="") as f:
         laptop = {int(r["cycle"]): r["M"] for r in csv.DictReader(f, delimiter="\t")}
     with (ROOT / f"data/source/lattice{qubits}.tsv").open(newline="") as f:
-        jed = [r for r in csv.DictReader(f, delimiter="\t") if int(r["cycle"]) == cycle][0]
+        cl = [r for r in csv.DictReader(f, delimiter="\t") if int(r["cycle"]) == cycle][0]
     with (ROOT / f"data/laptop/{ident}_l5_k3.tsv").open(newline="") as f:
         laptop5 = {int(r["cycle"]): r["M"] for r in csv.DictReader(f, delimiter="\t")}
     value = f"{float(laptop[cycle]):.7f}"
@@ -26,11 +26,11 @@ for qubits, cycle in [(51, 16), (51, 30), (74, 27)]:
                       "laptop_l5_value": f"{float(laptop5[cycle]):.7f}",
                       "laptop_l5_runtime_seconds_end_to_end": t5["wall_seconds_end_to_end"],
                       "laptop_l5_peak_memory_GB": t5["peak_rss_GB"],
-                      "archived_jed_l4": jed["loops_l4"], "archived_jed_l12": jed["loops_l12"],
-                      "difference_from_jed_l12": f"{float(value) - float(jed['loops_l12']):+.7f}",
+                      "cluster_l4": cl["loops_l4"], "cluster_l12": cl["loops_l12"],
+                      "difference_from_cluster_l12": f"{float(value) - float(cl['loops_l12']):+.7f}",
                       "certified_error_bound": ""})
     for ell in range(4, 13):
-        convergence.append({"circuit": ident, "ell": ell, "value": jed[f"loops_l{ell}"], "source": "archived Jed run"})
+        convergence.append({"circuit": ident, "ell": ell, "value": cl[f"loops_l{ell}"], "source": "cluster run"})
 for name, rows in [("benchmark_results.csv", endpoints), ("patch_size_comparison.csv", convergence)]:
     with (ROOT / "data" / name).open("w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
